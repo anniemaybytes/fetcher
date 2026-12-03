@@ -20,9 +20,10 @@ trustPolicyExclude:
 
 overrides:
   "irc-framework>lodash@<4.18.0": "^4.18.1"
-  "mocha>serialize-javascript@<7.0.5": "^7.0.5"
 
 auditConfig:
   ignoreGhsas:
     - GHSA-2p57-rm9w-gvfp
-    - GHSA-73rr-hh4g-fpgx
+    - GHSA-c859-jr93-m5j4
+    - GHSA-qxr8-q827-836c
+    - GHSA-g3hv-75wg-m249

@@ -2,9 +2,12 @@
   "extends": [
     "config:best-practices",
     "docker:disableMajor",
-    ":automergeTypes",
-    ":automergeLinters",
-    ":automergeDigest"
+    "group:monorepos",
+    "group:stylelint",
+    "group:postcss",
+    "default:automergeTypes",
+    "default:automergeLinters",
+    "default:automergeDigest"
   ],
   "ignorePresets": [
     "mergeConfidence:all-badges",
@@ -21,8 +24,6 @@
     ]
   },
   "semanticCommits": "disabled",
-  "ignorePaths": [],
-  "ignoreDeps": [],
   "lockFileMaintenance": {
     "enabled": true,
     "automerge": true,
