@@ -7,7 +7,7 @@ module.exports = {
   mode: 'production',
   context: path.resolve(__dirname, 'src'),
   watchOptions: {
-    ignored: ['lib/**/*.ts', 'node_modules/**']
+    ignored: ['lib/**/*.ts', 'node_modules/**'],
   },
   entry: {
     bundle: ['./static/js/index.js'],
@@ -48,8 +48,8 @@ module.exports = {
   plugins: [
     new WebpackManifestPlugin({}),
     new ProvidePlugin({
-      $: 'jquery',
-      jQuery: 'jquery',
+      $: ['jquery', '$'],
+      jQuery: ['jquery', 'jQuery'],
     }),
     new MiniCssExtractPlugin({
       filename: '[name].[contenthash].css',

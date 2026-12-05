@@ -3,6 +3,10 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
+## v11.0.1
+### Changed
+- Fix jQuery not being properly initialized in web interface
+
 ## v11.0.0
 ### Changed
 - Bumped minimum supported Node version to v24.11.0
